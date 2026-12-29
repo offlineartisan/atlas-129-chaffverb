@@ -1,10 +1,16 @@
 # atlas-129-chaffverb
 
-Unusual hybrid pitch-shift + echo + reverb smearer built with DPF
+**Blooming pitch** · Throw pitched grains into a blooming reverb.
+
+![Atlas 129 Blooming pitch CLAP editor with Interval, Throw, Blur and Blend controls](docs/screenshot.png)
+
+[More in Reverb and space](https://github.com/offlineartisan/gedk-atlas#reverb-and-space) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [GModal/ChaffVerb](https://github.com/GModal/ChaffVerb) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Unusual hybrid pitch-shift + echo + reverb smearer built with DPF
 
 ## Download (Linux & macOS CLAP)
 
